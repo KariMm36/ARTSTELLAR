@@ -1,0 +1,49 @@
+#home{
+    height: 100vh;
+    background-image: url("../media/nhan-nguyen-nNm1c2lF1Es-unsplash.jpg");
+    backdrop-filter:10vh;
+    background-position: center center;
+    background-size: cover;
+}
+
+
+.logo{
+    position: absolute;
+    width: 250px;
+    top: -20px;
+    left: 109px;
+    margin-bottom: 20px;
+}
+.logo a span{
+    color: rgb(104, 105, 123);
+    font-weight: 400;
+}
+
+.slash::after{
+     content: "/";
+    position: absolute;
+    left: 108px;
+    top: 24px;
+    width: 40px;
+    height: 30px;
+   color: white;
+}
+.slash::before{
+     content: "/";
+    position: absolute;
+    left: 203px;
+    top: 24px;
+    width: 40px;
+    height: 30px;
+   color: white;
+
+}
+#scroll{
+    background-color: aqua;
+    height: 100vh;
+    width: 100%;
+}
+
+#scroll .content{
+    background-image: linear-gradient(rgb(8, 15, 34) ,rgb(34, 68, 105));
+}
